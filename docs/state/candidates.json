@@ -1,24 +1,60 @@
 {
-  "scanned_at": "2026-11-29T01:32:05+00:00",
-  "count": 1,
+  "scanned_at": "2026-11-29T09:53:37+00:00",
+  "count": 2,
   "candidates": [
     {
+      "symbol": "O",
+      "score": 15.49,
+      "current_spread_pct": 1.56,
+      "h24_divergence": 27.85,
+      "verified": false,
+      "bsc": {
+        "addr": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
+        "price": 0.841691962019316,
+        "reserve": 3920388.0,
+        "h24": 27.501
+      },
+      "solana": {
+        "addr": "8Ry1aVoEHcxZEJua7r16EQ92xe1jFhLEvXoj4U2a9YYM",
+        "price": 0.8548330705041882,
+        "reserve": 855282133.0,
+        "h24": -0.353
+      },
+      "verification": {
+        "status": "unknown",
+        "chains": {
+          "bsc": {
+            "ok": false,
+            "reason": "CoinGecko未收录该链合约(404)",
+            "address": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4"
+          },
+          "solana": {
+            "ok": false,
+            "reason": "CoinGecko未收录该链合约(404)",
+            "address": "8Ry1aVoEHcxZEJua7r16EQ92xe1jFhLEvXoj4U2a9YYM"
+          }
+        },
+        "checked_at": "2026-11-29T09:53:51.597779+00:00",
+        "note": "无法自动验证，需人工核对: bscCoinGecko未收录该链合约(404); solanaCoinGecko未收录该链合约(404)"
+      }
+    },
+    {
       "symbol": "SKYAI",
-      "score": 4.44,
-      "current_spread_pct": 2.29,
-      "h24_divergence": 4.3,
+      "score": 5.65,
+      "current_spread_pct": 0.46,
+      "h24_divergence": 10.39,
       "verified": false,
       "bsc": {
         "addr": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
-        "price": 0.0334527990302245,
-        "reserve": 4573038.0,
-        "h24": -4.331
+        "price": 0.0329453017197097,
+        "reserve": 4498771.0,
+        "h24": -10.451
       },
       "solana": {
         "addr": "Gx9zHSrCAfoq3xqwfJaKYo5BoqtqdU7tLuNNmfg1Dm5x",
-        "price": 0.03270434029673276,
-        "reserve": 29683127.0,
-        "h24": -0.031
+        "price": 0.032796000591748434,
+        "reserve": 29492883.0,
+        "h24": -0.06
       },
       "verification": {
         "status": "unknown",
@@ -36,7 +72,7 @@
             "address": "Gx9zHSrCAfoq3xqwfJaKYo5BoqtqdU7tLuNNmfg1Dm5x"
           }
         },
-        "checked_at": "2026-11-29T01:32:19.660851+00:00",
+        "checked_at": "2026-11-29T09:54:05.840757+00:00",
         "note": "无法自动验证，需人工核对: solanaCoinGecko未收录该链合约(404)"
       }
     }
