@@ -1,5 +1,44 @@
 {
-  "scanned_at": "2026-11-30T01:07:59+00:00",
-  "count": 0,
-  "candidates": []
+  "scanned_at": "2026-11-30T10:17:16+00:00",
+  "count": 1,
+  "candidates": [
+    {
+      "symbol": "FIGHT",
+      "score": 8.23,
+      "current_spread_pct": 1.22,
+      "h24_divergence": 14.02,
+      "verified": false,
+      "bsc": {
+        "addr": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+        "price": 0.0147888311148182,
+        "reserve": 1218525.0,
+        "h24": 379.128
+      },
+      "solana": {
+        "addr": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+        "price": 0.014969519782312141,
+        "reserve": 136707.0,
+        "h24": 365.109
+      },
+      "verification": {
+        "status": "unknown",
+        "chains": {
+          "bsc": {
+            "ok": false,
+            "reason": "CoinGecko未收录该链合约(404)",
+            "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab"
+          },
+          "solana": {
+            "ok": true,
+            "coin_id": "fight-2",
+            "coin_name": "FIGHT",
+            "symbol": "fight",
+            "address": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU"
+          }
+        },
+        "checked_at": "2026-11-30T10:17:30.779449+00:00",
+        "note": "无法自动验证，需人工核对: bscCoinGecko未收录该链合约(404)"
+      }
+    }
+  ]
 }
