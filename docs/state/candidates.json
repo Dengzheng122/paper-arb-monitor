@@ -1,24 +1,24 @@
 {
-  "scanned_at": "2026-12-04T08:53:02+00:00",
+  "scanned_at": "2026-12-04T17:44:33+00:00",
   "count": 1,
   "candidates": [
     {
       "symbol": "ARIA",
-      "score": 4.9,
-      "current_spread_pct": 4.64,
-      "h24_divergence": 0.53,
+      "score": 4.02,
+      "current_spread_pct": 2.89,
+      "h24_divergence": 2.26,
       "verified": false,
       "bsc": {
         "addr": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
-        "price": 0.209703496881986,
-        "reserve": 2005552.0,
-        "h24": 0.973
+        "price": 0.204710294595414,
+        "reserve": 1997459.0,
+        "h24": -2.605
       },
       "solana": {
         "addr": "6wLDakP2Ec9rf6ERwzurQv9VagDh7GC42YJ4KtjZRfaB",
-        "price": 0.2004106613278079,
-        "reserve": 199243323.0,
-        "h24": 0.442
+        "price": 0.19896772061325718,
+        "reserve": 197996378.0,
+        "h24": -0.347
       },
       "verification": {
         "status": "unknown",
@@ -36,7 +36,7 @@
             "address": "6wLDakP2Ec9rf6ERwzurQv9VagDh7GC42YJ4KtjZRfaB"
           }
         },
-        "checked_at": "2026-12-04T08:53:17.276079+00:00",
+        "checked_at": "2026-12-04T17:44:48.584449+00:00",
         "note": "无法自动验证，需人工核对: solanaCoinGecko未收录该链合约(404)"
       }
     }
