@@ -1,42 +1,5 @@
 {
-  "scanned_at": "2026-12-06T15:32:16+00:00",
-  "count": 1,
-  "candidates": [
-    {
-      "symbol": "O",
-      "score": 6.5,
-      "current_spread_pct": 1.29,
-      "h24_divergence": 10.41,
-      "verified": false,
-      "bsc": {
-        "addr": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
-        "price": 0.846852855144815,
-        "reserve": 3944537.0,
-        "h24": -10.238
-      },
-      "solana": {
-        "addr": "8Ry1aVoEHcxZEJua7r16EQ92xe1jFhLEvXoj4U2a9YYM",
-        "price": 0.8577756860279208,
-        "reserve": 861599025.0,
-        "h24": 0.176
-      },
-      "verification": {
-        "status": "unknown",
-        "chains": {
-          "bsc": {
-            "ok": false,
-            "reason": "CoinGecko未收录该链合约(404)",
-            "address": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4"
-          },
-          "solana": {
-            "ok": false,
-            "reason": "CoinGecko未收录该链合约(404)",
-            "address": "8Ry1aVoEHcxZEJua7r16EQ92xe1jFhLEvXoj4U2a9YYM"
-          }
-        },
-        "checked_at": "2026-12-06T15:32:30.370749+00:00",
-        "note": "无法自动验证，需人工核对: bscCoinGecko未收录该链合约(404); solanaCoinGecko未收录该链合约(404)"
-      }
-    }
-  ]
+  "scanned_at": "2026-12-06T22:38:52+00:00",
+  "count": 0,
+  "candidates": []
 }
