@@ -1,24 +1,62 @@
 {
-  "scanned_at": "2026-12-05T17:46:32+00:00",
+  "scanned_at": "2026-12-06T05:59:26+00:00",
   "count": 2,
   "candidates": [
     {
+      "symbol": "IDOL",
+      "score": 17.01,
+      "current_spread_pct": 2.87,
+      "h24_divergence": 28.29,
+      "verified": false,
+      "bsc": {
+        "addr": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+        "price": 0.0247901712199495,
+        "reserve": 1067000.0,
+        "h24": 28.16
+      },
+      "solana": {
+        "addr": "7wUy677YhnBB9xFNwWZyzR2KiXWQiGaZV8ycXtaqVeg9",
+        "price": 0.025500473548808477,
+        "reserve": 25085712.0,
+        "h24": -0.129
+      },
+      "verification": {
+        "status": "unknown",
+        "chains": {
+          "bsc": {
+            "ok": true,
+            "coin_id": "meet48",
+            "coin_name": "MEET48",
+            "symbol": "idol",
+            "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07"
+          },
+          "solana": {
+            "ok": false,
+            "reason": "CoinGecko未收录该链合约(404)",
+            "address": "7wUy677YhnBB9xFNwWZyzR2KiXWQiGaZV8ycXtaqVeg9"
+          }
+        },
+        "checked_at": "2026-12-06T05:59:40.587632+00:00",
+        "note": "无法自动验证，需人工核对: solanaCoinGecko未收录该链合约(404)"
+      }
+    },
+    {
       "symbol": "O",
-      "score": 28.72,
-      "current_spread_pct": 8.06,
-      "h24_divergence": 41.32,
+      "score": 6.16,
+      "current_spread_pct": 4.78,
+      "h24_divergence": 2.74,
       "verified": false,
       "bsc": {
         "addr": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
-        "price": 0.925162223850632,
-        "reserve": 4281843.0,
-        "h24": 41.236
+        "price": 0.816871710111311,
+        "reserve": 3817290.0,
+        "h24": -2.64
       },
       "solana": {
         "addr": "8Ry1aVoEHcxZEJua7r16EQ92xe1jFhLEvXoj4U2a9YYM",
-        "price": 0.8561418384380113,
-        "reserve": 866071547.0,
-        "h24": -0.08
+        "price": 0.8559512789867656,
+        "reserve": 857672032.0,
+        "h24": 0.103
       },
       "verification": {
         "status": "unknown",
@@ -34,44 +72,8 @@
             "address": "8Ry1aVoEHcxZEJua7r16EQ92xe1jFhLEvXoj4U2a9YYM"
           }
         },
-        "checked_at": "2026-12-05T17:46:47.120870+00:00",
+        "checked_at": "2026-12-06T05:59:54.773120+00:00",
         "note": "无法自动验证，需人工核对: bscCoinGecko未收录该链合约(404); solanaCoinGecko未收录该链合约(404)"
-      }
-    },
-    {
-      "symbol": "IDOL",
-      "score": 13.75,
-      "current_spread_pct": 6.24,
-      "h24_divergence": 15.01,
-      "verified": false,
-      "bsc": {
-        "addr": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
-        "price": 0.0240260105128869,
-        "reserve": 1045668.0,
-        "h24": 14.939
-      },
-      "solana": {
-        "addr": "7wUy677YhnBB9xFNwWZyzR2KiXWQiGaZV8ycXtaqVeg9",
-        "price": 0.02552533817828989,
-        "reserve": 25820665.0,
-        "h24": -0.075
-      },
-      "verification": {
-        "status": "unknown",
-        "chains": {
-          "bsc": {
-            "ok": false,
-            "reason": "CoinGecko限流(429)，稍后重试",
-            "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07"
-          },
-          "solana": {
-            "ok": false,
-            "reason": "CoinGecko限流(429)，稍后重试",
-            "address": "7wUy677YhnBB9xFNwWZyzR2KiXWQiGaZV8ycXtaqVeg9"
-          }
-        },
-        "checked_at": "2026-12-05T17:47:01.349280+00:00",
-        "note": "无法自动验证，需人工核对: bscCoinGecko限流(429)，稍后重试; solanaCoinGecko限流(429)，稍后重试"
       }
     }
   ]
