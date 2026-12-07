@@ -1,5 +1,44 @@
 {
-  "scanned_at": "2026-12-07T04:00:57+00:00",
-  "count": 0,
-  "candidates": []
+  "scanned_at": "2026-12-07T15:58:42+00:00",
+  "count": 1,
+  "candidates": [
+    {
+      "symbol": "SKYAI",
+      "score": 40.11,
+      "current_spread_pct": 18.07,
+      "h24_divergence": 44.09,
+      "verified": false,
+      "bsc": {
+        "addr": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+        "price": 0.0387022598388082,
+        "reserve": 4493839.0,
+        "h24": 43.942
+      },
+      "solana": {
+        "addr": "Gx9zHSrCAfoq3xqwfJaKYo5BoqtqdU7tLuNNmfg1Dm5x",
+        "price": 0.032779107617751053,
+        "reserve": 30048715.0,
+        "h24": -0.144
+      },
+      "verification": {
+        "status": "unknown",
+        "chains": {
+          "bsc": {
+            "ok": true,
+            "coin_id": "skyai",
+            "coin_name": "SkyAI",
+            "symbol": "skyai",
+            "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10"
+          },
+          "solana": {
+            "ok": false,
+            "reason": "CoinGecko未收录该链合约(404)",
+            "address": "Gx9zHSrCAfoq3xqwfJaKYo5BoqtqdU7tLuNNmfg1Dm5x"
+          }
+        },
+        "checked_at": "2026-12-07T15:58:56.943853+00:00",
+        "note": "无法自动验证，需人工核对: solanaCoinGecko未收录该链合约(404)"
+      }
+    }
+  ]
 }
