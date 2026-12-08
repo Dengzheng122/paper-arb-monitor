@@ -1,24 +1,24 @@
 {
-  "scanned_at": "2026-12-08T04:55:10+00:00",
+  "scanned_at": "2026-12-08T16:15:04+00:00",
   "count": 1,
   "candidates": [
     {
       "symbol": "SKYAI",
-      "score": 38.39,
-      "current_spread_pct": 20.14,
-      "h24_divergence": 36.51,
+      "score": 16.45,
+      "current_spread_pct": 14.77,
+      "h24_divergence": 3.36,
       "verified": false,
       "bsc": {
         "addr": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
-        "price": 0.039412366022632,
-        "reserve": 4490521.0,
-        "h24": 36.757
+        "price": 0.0375241619589933,
+        "reserve": 4336705.0,
+        "h24": -3.355
       },
       "solana": {
         "addr": "Gx9zHSrCAfoq3xqwfJaKYo5BoqtqdU7tLuNNmfg1Dm5x",
-        "price": 0.032806388487168214,
-        "reserve": 29918047.0,
-        "h24": 0.245
+        "price": 0.032695338683567825,
+        "reserve": 28981055.0,
+        "h24": 0.008
       },
       "verification": {
         "status": "unknown",
@@ -36,7 +36,7 @@
             "address": "Gx9zHSrCAfoq3xqwfJaKYo5BoqtqdU7tLuNNmfg1Dm5x"
           }
         },
-        "checked_at": "2026-12-08T04:55:24.827354+00:00",
+        "checked_at": "2026-12-08T16:15:22.378554+00:00",
         "note": "无法自动验证，需人工核对: solanaCoinGecko未收录该链合约(404)"
       }
     }
