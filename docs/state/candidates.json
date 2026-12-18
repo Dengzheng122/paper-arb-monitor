@@ -1,5 +1,44 @@
 {
-  "scanned_at": "2026-12-18T12:02:27+00:00",
-  "count": 0,
-  "candidates": []
+  "scanned_at": "2026-12-18T17:48:42+00:00",
+  "count": 1,
+  "candidates": [
+    {
+      "symbol": "IDOL",
+      "score": 5.32,
+      "current_spread_pct": 3.03,
+      "h24_divergence": 4.58,
+      "verified": false,
+      "bsc": {
+        "addr": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+        "price": 0.0262703840148766,
+        "reserve": 1044994.0,
+        "h24": 4.586
+      },
+      "solana": {
+        "addr": "7wUy677YhnBB9xFNwWZyzR2KiXWQiGaZV8ycXtaqVeg9",
+        "price": 0.02549820421046317,
+        "reserve": 26144391.0,
+        "h24": 0.008
+      },
+      "verification": {
+        "status": "unknown",
+        "chains": {
+          "bsc": {
+            "ok": true,
+            "coin_id": "meet48",
+            "coin_name": "MEET48",
+            "symbol": "idol",
+            "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07"
+          },
+          "solana": {
+            "ok": false,
+            "reason": "CoinGecko未收录该链合约(404)",
+            "address": "7wUy677YhnBB9xFNwWZyzR2KiXWQiGaZV8ycXtaqVeg9"
+          }
+        },
+        "checked_at": "2026-12-18T17:48:56.915139+00:00",
+        "note": "无法自动验证，需人工核对: solanaCoinGecko未收录该链合约(404)"
+      }
+    }
+  ]
 }
